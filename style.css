@@ -1,0 +1,184 @@
+/* =========================
+   GERAL
+========================= */
+body {
+    background: #f5f7fb;
+    font-family: Arial, Helvetica, sans-serif;
+}
+ 
+/* =========================
+   HEADER
+========================= */
+header {
+    background: linear-gradient(90deg, #0d6efd, #198754);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+ 
+/* =========================
+   BOTÃO VOLTAR
+========================= */
+a.btn-secondary {
+    border-radius: 20px;
+    padding: 8px 20px;
+    font-weight: bold;
+}
+ 
+/* =========================
+   GRID DOS CARDS
+========================= */
+.row {
+    justify-content: center;
+}
+ 
+/* =========================
+   CARD
+========================= */
+.card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+ 
+/* EFEITO HOVER */
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+ 
+/* IMAGEM */
+.card img {
+    height: 160px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+ 
+/* ZOOM NA IMAGEM */
+.card:hover img {
+    transform: scale(1.05);
+}
+ 
+/* TÍTULO */
+.card-title {
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+ 
+/* BOTÃO */
+.card button {
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+ 
+.card button:hover {
+    transform: scale(1.05);
+}
+ 
+/* =========================
+   MODAL
+========================= */
+.modal-content {
+    border-radius: 15px;
+}
+ 
+.modal-header {
+    border-radius: 15px 15px 0 0;
+}
+ 
+/* =========================
+   FOOTER
+========================= */
+footer {
+    margin-top: 40px;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+/* =========================
+   GERAL
+========================= */
+body {
+    background: #eef2f7;
+    font-family: Arial, Helvetica, sans-serif;
+}
+ 
+/* =========================
+   HEADER
+========================= */
+header {
+    background: linear-gradient(90deg, #0d6efd, #198754);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+ 
+/* =========================
+   CARROSSEL
+========================= */
+#carrosselCopa {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+ 
+/* IMAGENS DO CARROSSEL */
+.carousel-inner img {
+    height: 450px;
+    object-fit: cover;
+    filter: brightness(0.9);
+    transition: transform 0.5s ease;
+}
+ 
+/* EFEITO SUAVE AO TROCAR */
+.carousel-item.active img {
+    transform: scale(1.02);
+}
+ 
+/* BOTÕES DO CARROSSEL */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: rgba(0,0,0,0.5);
+    border-radius: 50%;
+    padding: 20px;
+}
+ 
+/* =========================
+   BOTÃO PRINCIPAL
+========================= */
+button.btn-primary {
+    border-radius: 30px;
+    padding: 12px 25px;
+    font-weight: bold;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+ 
+button.btn-primary:hover {
+    transform: scale(1.05);
+    background: #0b5ed7;
+}
+ 
+/* =========================
+   NAV (se usar depois)
+========================= */
+nav {
+    color: white;
+}
+ 
+/* =========================
+   FOOTER
+========================= */
+footer {
+    font-size: 14px;
+    letter-spacing: 1px;
+    margin-top: 40px;
+}
+ 
+/* LINK DO GITHUB */
+footer a {
+    font-weight: bold;
+}
+ 
+footer a:hover {
+    text-decoration: underline;
+}
